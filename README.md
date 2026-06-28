@@ -25,7 +25,6 @@ Currently exploring AI/RAG pipelines and cloud infrastructure after completing a
 | [Financial Data Warehouse](https://github.com/VisovanC/financial_dw) | Java 21 · Spring Boot · MongoDB · Spark · Docker | Temporal append-only data warehouse for crypto markets. Includes Spark analytics jobs, a REST API, and an MCP server with LLM assistant for natural-language queries. |
 | [Flight Delay Prediction](https://github.com/vladandrei218/BDT) | PySpark · GBT · RandomForest | End-to-end ML pipeline on ~6M flight records. Best AUC ≈ 0.72 with GBTClassifier. |
 | [Cross-Chain Blockchain](https://github.com/VisovanC/Projects) | Solidity · Sui · React | Smart contracts enabling trustless cross-chain asset transfers on Ethereum and Sui. |
-| [Automotive Embedded SW](https://github.com/VisovanC/Projects) | C/C++ | Embedded software for automotive systems — led a student team in collaboration with a Timișoara automotive company. |
 
 ---
 
