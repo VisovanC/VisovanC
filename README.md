@@ -21,7 +21,7 @@ Currently exploring AI/RAG pipelines and cloud infrastructure after completing a
 
 | Project | Stack | Description |
 |---|---|---|
-| [Stock Portfolio Optimizer](https://github.com/VisovanC/Projects) | Java · Encog · Yahoo Finance API | Neural network-based portfolio optimizer for my Bachelor Thesis. Trained on real market data, benchmarked against baseline strategies. |
+| [Stock Portfolio Optimizer]() | Java · Encog · Yahoo Finance API | Neural network-based portfolio optimizer for my Bachelor Thesis. Trained on real market data, benchmarked against baseline strategies. |
 | [Financial Data Warehouse](https://github.com/VisovanC/financial_dw) | Java 21 · Spring Boot · MongoDB · Spark · Docker | Temporal append-only data warehouse for crypto markets. Includes Spark analytics jobs, a REST API, and an MCP server with LLM assistant for natural-language queries. |
 | [Flight Delay Prediction](https://github.com/vladandrei218/BDT) | PySpark · GBT · RandomForest | End-to-end ML pipeline on ~6M flight records. Best AUC ≈ 0.72 with GBTClassifier. |
 | [Cross-Chain Blockchain](https://github.com/VisovanC/Projects) | Solidity · Sui · React | Smart contracts enabling trustless cross-chain asset transfers on Ethereum and Sui. |
